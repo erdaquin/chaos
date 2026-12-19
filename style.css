@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  background: #000;
+  color: white;
+  text-align: center;
+}
+
+canvas {
+  display: block;
+  margin: auto;
+  width: min(100vw, 133.33333vh);
+  height: auto;
+  image-rendering: pixelated;
+}
